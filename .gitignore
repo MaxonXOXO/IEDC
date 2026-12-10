@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env*.local
+.DS_Store
+
+# local tooling / reference material (not part of the deployed site)
+.logs
+.opencode
+.impeccable
+iedc-technical-team
