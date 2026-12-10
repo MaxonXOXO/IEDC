@@ -53,10 +53,7 @@ export function Workshop() {
         </>
       }
       intro={
-        <p>
-          A 3D printer, two materials, a student team and a shelf of finished
-          parts. Bring a model, or bring a problem worth prototyping.
-        </p>
+        <p>Bring a CAD model or a problem worth prototyping.</p>
       }
       className="workshop"
       tone="deep"
@@ -180,10 +177,8 @@ export function Workshop() {
             </a>
           </div>
           <p className="workshop__fineprint">
-            Orders are reviewed by the IEDC team before printing. The order
-            queue returns with the portal migration; until then, the team
-            handles requests by email. Student projects and outside prototypes
-            are both welcome.
+            Orders are reviewed by the team before printing. Student projects
+            and external prototypes welcome.
           </p>
         </div>
       </div>

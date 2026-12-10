@@ -16,6 +16,8 @@ const links = [
   { label: "Contact", href: "/#contact" },
 ];
 
+const mobileLinks = [{ label: "Home", href: "/" }, ...links];
+
 export function SiteHeader() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -90,7 +92,7 @@ export function SiteHeader() {
 
           <div className="header__actions">
             <Link href="/login" className="header__signin">
-              Sign in
+              Portal
             </Link>
             <Link href="/idea-portal" className="btn btn--maroon btn--small">
               Start an idea
@@ -133,7 +135,7 @@ export function SiteHeader() {
           </button>
         </div>
         <nav className="shell menu__nav" aria-label="Menu">
-          {links.map((link, index) => (
+          {mobileLinks.map((link, index) => (
             <Link
               key={link.href}
               href={link.href}

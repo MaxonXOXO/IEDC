@@ -37,9 +37,8 @@ export function SiteFooter() {
           <div className="footer__col footer__col--wide">
             <p className="footer__kicker">The public record</p>
             <p className="footer__statement">
-              IEDC@SAINTGITS is the Innovation and Entrepreneurship Development
-              Centre at Saintgits College of Engineering — a Kerala Startup
-              Mission initiative active on campus since 2011.
+              Student innovation &amp; entrepreneurship cell at Saintgits College
+              of Engineering (KSUM, est. 2011).
             </p>
             <address className="footer__address">
               <span>
@@ -77,10 +76,7 @@ export function SiteFooter() {
                 </li>
               ))}
               <li>
-                <Link href="/login">Student sign in</Link>
-              </li>
-              <li>
-                <Link href="/login">Staff / admin login</Link>
+                <Link href="/login">Portal status</Link>
               </li>
             </ul>
           </nav>

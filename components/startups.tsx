@@ -17,8 +17,8 @@ export function Startups() {
       }
       intro={
         <p>
-          Eleven ventures incubated at Saintgits College of Engineering. Open a
-          row for the founders, the department and the public link.
+          Eleven ventures incubated at Saintgits. Expand any row for founders
+          and links.
         </p>
       }
       className="startups"
@@ -82,8 +82,7 @@ export function Startups() {
         ))}
       </div>
       <p className="startups__fineprint">
-        Register consolidated from the public legacy list. Duplicate rows for AT
-        Bots and Tessat Space have been merged.
+        Consolidated from the public register (merged duplicate legacy entries).
       </p>
     </Section>
   );

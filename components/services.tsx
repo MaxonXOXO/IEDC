@@ -17,10 +17,7 @@ export function Services() {
         </>
       }
       intro={
-        <p>
-          Six services run through the centre. Each one has a route into the
-          team, the workshop or the portal.
-        </p>
+        <p>Six campus routes—into the team, workshop, or portal.</p>
       }
       className="services"
     >

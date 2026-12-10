@@ -19,7 +19,7 @@ export function Hero() {
           <div className="stamp" aria-label="The Big Idea Portal, open for ideas">
             <span className="stamp__line">Open for ideas</span>
             <span className="stamp__big">Big Idea Portal</span>
-            <span className="stamp__line">2026 intake</span>
+            <span className="stamp__line">Groups of 2–3</span>
           </div>
         </div>
 
@@ -31,9 +31,8 @@ export function Hero() {
               <span className="hero__line hero__line--accent">Innovate</span>
             </h1>
             <p className="hero__lede">
-              The Innovation and Entrepreneurship Development Centre at
-              Saintgits College of Engineering. A Kerala Startup Mission
-              initiative, on campus since 2011.
+              Saintgits College of Engineering&apos;s Kerala Startup Mission
+              innovation hub, active since 2011.
             </p>
             <a className="hero__scroll" href="#problems">
               <span>Browse the problem shelf</span>

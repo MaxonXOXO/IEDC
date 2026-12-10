@@ -6,7 +6,7 @@ import { ArrowUpRight, Plus, Minus } from "lucide-react";
 import { Section } from "@/components/section";
 import { problems, problemThemes } from "@/data/site";
 
-const PREVIEW = 6;
+const PREVIEW = 4;
 
 export function ProblemShelf() {
   const [theme, setTheme] = useState<(typeof problemThemes)[number]>("All");
@@ -34,9 +34,8 @@ export function ProblemShelf() {
       }
       intro={
         <p>
-          Twenty-five problems drawn from YIP Kerala, the Kerala Hackathon and
-          Smart India Hackathon briefs. Pick one, form a group of two or three,
-          and take it into the Big Idea Portal.
+          25 briefs from YIP Kerala, Kerala Hackathon, and Smart India Hackathon.
+          Pick one or bring your own.
         </p>
       }
       className="problems"
@@ -125,24 +124,24 @@ export function ProblemShelf() {
             <ol className="process__list">
               <li>
                 <span>01</span>
-                <p>Browse the shelf or bring your own problem.</p>
+                <p>Pick a brief or bring your own.</p>
               </li>
               <li>
                 <span>02</span>
-                <p>Form a group of two or three students.</p>
+                <p>Team up (2–3 students).</p>
               </li>
               <li>
                 <span>03</span>
-                <p>Submit the idea and keep the tracking code.</p>
+                <p>Submit &amp; save your tracking code.</p>
               </li>
               <li>
                 <span>04</span>
-                <p>The IEDC team reviews it and responds with next steps.</p>
+                <p>IEDC reviews and follows up.</p>
               </li>
             </ol>
           </div>
           <div className="aside-cta">
-            <p>Already have a problem worth solving?</p>
+            <p>Have your own problem?</p>
             <Link href="/idea-portal" className="btn btn--ink btn--full">
               Start your own idea
               <ArrowUpRight aria-hidden="true" size={16} />

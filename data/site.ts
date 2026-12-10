@@ -37,7 +37,7 @@ export const services: Service[] = [
     index: "01",
     title: "Startup assistance",
     description:
-      "Transform innovative ideas into scalable startups with the support of IEDC@SAINTGITS. From idea validation to incubation, we help innovators build with confidence.",
+      "Support from idea validation through campus incubation.",
     meta: "Idea validation · Incubation",
     href: "/idea-portal",
     cta: "Start an idea",
@@ -46,7 +46,7 @@ export const services: Service[] = [
     index: "02",
     title: "Industry-focused skill labs",
     description:
-      "Develop practical skills through workshops, technical sessions and innovation-driven events. Gain hands-on exposure to emerging technologies and industry trends.",
+      "Hands-on workshops and technical sessions on emerging tools.",
     meta: "Workshops · Technical sessions",
     href: "/#record",
     cta: "See the calendar",
@@ -55,7 +55,7 @@ export const services: Service[] = [
     index: "03",
     title: "Intellectual property support",
     description:
-      "Protect your ideas with guidance in patent filing, documentation and IP awareness. We help innovators secure and strengthen their creations.",
+      "Guidance on patent filing, documentation, and IP protection.",
     meta: "Patents · Documentation",
     href: "/idea-portal",
     cta: "Ask about IP",
@@ -64,7 +64,7 @@ export const services: Service[] = [
     index: "04",
     title: "Expert mentorship network",
     description:
-      "Learn from experienced mentors, entrepreneurs and industry professionals. Receive valuable guidance to refine ideas, projects and startup goals.",
+      "1-on-1 guidance from founders, faculty, and industry mentors.",
     meta: "Mentors · Industry review",
     href: "/idea-portal",
     cta: "Request a mentor",
@@ -73,7 +73,7 @@ export const services: Service[] = [
     index: "05",
     title: "3D printing services",
     description:
-      "Revolutionise your prototyping and manufacturing process with our 3D printing service. Our experienced team can help bring your designs to life.",
+      "Rapid FDM prototyping in PLA and ABS on our campus printer.",
     meta: "PLA · ABS · Ender S1 Pro",
     href: "/#workshop",
     cta: "See the workshop",
@@ -82,7 +82,7 @@ export const services: Service[] = [
     index: "06",
     title: "3D modelling & prototyping",
     description:
-      "Dive into an enhanced project experience with high-precision 3D modelling and prototyping services provided by IEDC@SAINTGITS.",
+      "High-precision CAD modelling and physical prototype builds.",
     meta: "CAD · Prototypes",
     href: "/#workshop",
     cta: "See the workshop",
@@ -94,14 +94,14 @@ export const faculty: Person[] = [
     name: "Er. Chinn Mohan",
     role: "Nodal Officer",
     image: "/images/faculty/chinn-mohan.webp",
-    bio: "Dedicated and experienced, Er. Chinn Mohanan serves as Nodal Officer of IEDC@SAINTGITS.",
+    bio: "Leads institutional strategy and mentoring as Nodal Officer.",
     linkedin: "https://www.linkedin.com/in/chinn-mohanan-914b3341/",
   },
   {
     name: "Sneha M. Varghese",
     role: "Asst. Nodal Officer",
     image: "/images/faculty/sneha-m-varghese.jpeg",
-    bio: "Supports IEDC@SAINTGITS activities by coordinating faculty-level initiatives and execution.",
+    bio: "Coordinates faculty-level initiatives and campus execution.",
   },
 ];
 
@@ -110,61 +110,61 @@ export const execom: Person[] = [
     name: "Steny Thankkam Raju",
     role: "Student Lead I",
     image: "/images/team/steny-thankkam-raju.jpeg",
-    bio: "Leads overall execution of IEDC initiatives and keeps teams aligned on outcomes.",
+    bio: "Leads IEDC execution and team alignment.",
   },
   {
     name: "Mathew Tito",
     role: "Student Lead II",
     image: "/images/team/mathew-tito.jpeg",
-    bio: "Supports strategic planning and coordination across events, projects and collaborations.",
+    bio: "Coordinates events, projects, and partnerships.",
   },
   {
     name: "Lakshmi Ratheesan",
     role: "Women Innovation Lead",
     image: "/images/team/lakshmi-ratheesan.jpeg",
-    bio: "Builds an inclusive innovation culture by enabling women-led ideas and initiatives.",
+    bio: "Champions women-led ideas and inclusive participation.",
   },
   {
     name: "Amina Sidhyc",
     role: "Quality and Operations Lead",
     image: "/images/team/amina-sidhyc.jpeg",
-    bio: "Improves operational quality and ensures process consistency across all team activities.",
+    bio: "Maintains operational quality and process consistency.",
   },
   {
     name: "Shanima Shaji",
     role: "Finance Lead",
     image: "/images/team/shanima-shaji.jpeg",
-    bio: "Oversees budgets and spending plans to keep initiatives financially healthy and sustainable.",
+    bio: "Manages budgets and financial planning.",
   },
   {
     name: "Niz Maria Roy",
     role: "Branding and Marketing Lead",
     image: "/images/team/niz-maria-roy.jpeg",
-    bio: "Shapes brand visibility through campaigns, communication strategy and outreach.",
+    bio: "Drives campaigns, outreach, and brand visibility.",
   },
   {
     name: "Adithyan B",
     role: "Community Lead",
     image: "/images/team/adithyan-b.jpeg",
-    bio: "Strengthens community engagement through collaboration, networking and participation.",
+    bio: "Grows campus engagement and peer networking.",
   },
   {
     name: "Ashin K Suresh",
     role: "Creative and Innovation Lead",
     image: "/images/team/ashin-k-suresh.jpeg",
-    bio: "Drives creative direction for innovation storytelling, ideation and campaign assets.",
+    bio: "Directs creative storytelling and campaign assets.",
   },
   {
     name: "Richu V Prakash",
     role: "Technical Lead",
     image: "/images/team/richu-v-prakash.jpeg",
-    bio: "Guides technical execution for products, prototypes and engineering-focused initiatives.",
+    bio: "Guides technical builds, prototypes, and engineering.",
   },
   {
     name: "Sarang Krishna R",
     role: "IPR and Research Lead",
     image: "/images/team/sarang-krishna-r.jpeg",
-    bio: "Leads research and IP documentation to support idea protection and responsible innovation.",
+    bio: "Supports research and patent documentation.",
   },
 ];
 
@@ -178,7 +178,7 @@ export const startups: Startup[] = [
       { name: "Sharlet George Kurian", note: "2022–26" },
     ],
     description:
-      "Innovating AI-driven robotics to deliver tailored solutions for real-world challenges.",
+      "AI-driven robotics for real-world automation challenges.",
     website: "https://atbots.net/",
   },
   {
@@ -192,7 +192,7 @@ export const startups: Startup[] = [
       { name: "Bijin Kurian Kalayil", note: "CMO" },
     ],
     description:
-      "A pioneering aerospace startup dedicated to making space technology accessible and sustainable for the next generation.",
+      "Aerospace startup making space technology accessible and sustainable.",
     website: "https://tessat.space/",
   },
   {
@@ -212,7 +212,7 @@ export const startups: Startup[] = [
       { name: "Er. Nishanth P R" },
     ],
     description:
-      "A start-up incubated at Saintgits College of Engineering in 2019 under the Saintgits Centre for Innovation and Entrepreneurship (SCIE). Its initial focus was scrolling LED displays; the partnership was registered in April 2021 and the company holds GST and MSME registrations. It designs and builds electronic hardware, software, IT, networking and IoT products, including water-level controllers, automated sanitising machines, digital control systems for small industry, and advanced LED displays and video walls.",
+      "Incubated in 2019 under SCIE; builds LED displays, IoT water-level controllers, automated sanitisers, and industrial control systems.",
     website: "https://mskart.in/",
   },
   {
@@ -224,7 +224,7 @@ export const startups: Startup[] = [
       { name: "Polly Thomas", note: "Asst. Prof., EEE" },
     ],
     description:
-      "Works on an electric-vehicle ecosystem that helps enterprises optimise EV operations and GHG emissions to execute EV-driven logistics at scale through an AI and IoT technology platform.",
+      "AI and IoT platform helping enterprises optimise EV fleet operations and emissions.",
   },
   {
     name: "Tecly Innovations",
@@ -286,175 +286,175 @@ const rawProblems: Omit<Problem, "id">[] = [
     category: "Disaster Management (YIP Kerala)",
     theme: "Disaster & climate",
     description:
-      "Hill tracts like Wayanad and Idukki lack real-time soil saturation and ground-movement monitoring. Build a low-cost solar IoT mesh — tilt sensors, soil moisture, LoRaWAN — to trigger automated SMS and siren alerts for remote settlements before slope failures.",
+      "Low-cost solar IoT mesh (tilt, soil moisture, LoRaWAN) to trigger SMS and siren alerts before slope failures.",
   },
   {
     title: "AI-powered multi-source flood rescue coordinator",
     category: "Disaster Management (Kerala Hackathon)",
     theme: "Disaster & climate",
     description:
-      "During severe monsoons, emergency command centres are overwhelmed by duplicate SOS calls and unstructured WhatsApp and social media reports. Create an NLP aggregation tool that deduplicates distress signals, extracts geo-coordinates and prioritises rescue routing on a live GIS map.",
+      "NLP tool that deduplicates monsoon SOS calls and WhatsApp reports, extracts coordinates, and maps rescue routes.",
   },
   {
     title: "Post-flood well contamination and waterborne disease mapper",
     category: "Public Health & Water (YIP Kerala)",
     theme: "Health & water",
     description:
-      "Floodwaters submerge open wells and septic tanks across rural Kerala, causing rapid outbreaks of leptospirosis and waterborne diseases. Build an offline-first mobile app for ASHA and health workers to log water test data and map contaminated wells.",
+      "Offline-first mobile app for ASHA workers to log post-flood water tests and map contaminated rural wells.",
   },
   {
     title: "Haritha Karma Sena smart waste collection and route optimiser",
     category: "Waste Management (YIP Kerala)",
     theme: "Waste & energy",
     description:
-      "Local self-governments and Haritha Karma Sena workers struggle with tracking household waste segregation and optimising collection routes. Develop an IoT bin-monitoring and dynamic route-optimisation platform for micro-composting centres.",
+      "IoT bin-monitoring and dynamic route-optimisation platform for local self-governments and micro-composting centres.",
   },
   {
     title: "Incentivised community waste exchange",
     category: "Clean & Green Tech (SIH / YIP)",
     theme: "Waste & energy",
     description:
-      "Encourage sustained source-level segregation of plastic and e-waste by letting citizens scan QR codes when handing over segregated waste to local sanitation workers, earning redeemable green tokens or local business discounts.",
+      "QR-based waste handoff system rewarding citizens with green tokens or local discounts for segregated plastic and e-waste.",
   },
   {
     title: "Post-disaster solid waste and debris volume estimator",
     category: "Disaster & Waste (Kerala Hackathon)",
     theme: "Waste & energy",
     description:
-      "Extreme floods generate five to fifteen times normal waste volume — debris, ruined appliances, organic rot. Build a computer-vision tool using drone or satellite imagery to estimate debris volume and help authorities dispatch exact machinery.",
+      "Computer-vision tool using drone or satellite imagery to estimate flood debris volume and dispatch machinery.",
   },
   {
     title: "AI crop disease and pest detection for Kerala spices and paddy",
     category: "Smart Farming (YIP Kerala / SIH)",
     theme: "Agriculture & food",
     description:
-      "Smallholder farmers in Kerala face heavy losses from pepper, cardamom and paddy diseases. Build an offline-capable edge-AI mobile app that identifies leaf diseases from photos and recommends localised organic and chemical treatments in Malayalam.",
+      "Offline edge-AI app that detects pepper, cardamom, and paddy leaf diseases from photos with Malayalam treatment advice.",
   },
   {
     title: "Flood-resilient precision farming for Kuttanad polders",
     category: "Agriculture (YIP Kerala)",
     theme: "Agriculture & food",
     description:
-      "Kuttanad's below-sea-level paddy fields face frequent bund breaches and salinity intrusion. Design an IoT water-level and salinity monitoring system with predictive pump scheduling to protect crops.",
+      "IoT water-level and salinity monitoring with predictive pump scheduling for Kuttanad's below-sea-level paddy fields.",
   },
   {
     title: "Blockchain-based farm-to-market traceability for Kerala produce",
     category: "AgriTech & Supply Chain (SIH)",
     theme: "Agriculture & food",
     description:
-      "Ensure fair pricing and provenance for GI-tagged Kerala produce — Malabar pepper, Pokkali rice, Marayoor jaggery — using a transparent supply-chain tracker from farm cooperatives to consumers.",
+      "Transparent supply-chain tracker verifying provenance and fair pricing for GI-tagged Malabar pepper, Pokkali rice, and jaggery.",
   },
   {
     title: "Smart fishing vessel safety and boundary alert system",
     category: "Fisheries & Ocean Science (YIP Kerala)",
     theme: "Disaster & climate",
     description:
-      "Traditional fishermen along Kerala's coast face sudden squalls and maritime boundary crossings. Build a low-cost LoRa or satellite-assisted beacon that provides offline weather alerts, SOS broadcasting and boundary warnings.",
+      "Low-cost LoRa or satellite beacon for small boats providing offline weather alerts, SOS, and maritime boundary warnings.",
   },
   {
     title: "Predictive crowd and carrying-capacity monitor for fragile tourist spots",
     category: "Tourism (Kerala Hackathon)",
     theme: "Tourism & culture",
     description:
-      "Destinations like Munnar, Wayanad and Fort Kochi suffer from seasonal over-tourism. Build a predictive analytics dashboard using footfall and booking data to regulate entry limits and suggest offbeat alternatives.",
+      "Analytics dashboard using footfall and booking data to manage entry limits at Munnar, Wayanad, and Fort Kochi.",
   },
   {
     title: "Deposit-refund plastic footprint tracker for eco-tourism treks",
     category: "Tourism & Environment (YIP Kerala)",
     theme: "Tourism & culture",
     description:
-      "Reduce non-biodegradable litter on trekking trails such as Chembra Peak and Agasthyarkoodam with a barcode deposit-refund system where trekkers check in plastic items at base camp and reclaim their deposit on return.",
+      "Barcode deposit-refund system for trekking trails where visitors log plastic items at base camp and reclaim deposits on exit.",
   },
   {
     title: "Multilingual AR heritage and accessible navigation guide",
     category: "Culture & Tourism (SIH / YIP)",
     theme: "Tourism & culture",
     description:
-      "Create an offline-capable augmented-reality mobile guide for Kerala's heritage sites — Muziris, Fort Kochi — with audio narration in Malayalam, English and foreign languages, plus accessibility mapping for differently-abled visitors.",
+      "Offline AR mobile guide for heritage sites with multilingual audio and accessibility routing for differently-abled visitors.",
   },
   {
     title: "Elderly fall detection and medication companion for nuclear families",
     category: "Assistive Tech & Healthcare (YIP Kerala)",
     theme: "Health & water",
     description:
-      "With many Kerala youth working abroad, elderly parents often live alone. Design a privacy-preserving wearable or ambient sensor system that detects falls, tracks medication adherence and alerts family or local clinics.",
+      "Privacy-preserving wearable or ambient sensor that detects falls, tracks medication, and alerts family or local clinics.",
   },
   {
     title: "AI-driven Malayalam public-health and symptom-triage chatbot",
     category: "MedTech / HealthTech (SIH)",
     theme: "Health & water",
     description:
-      "Build a conversational AI assistant in Malayalam — voice and text — to provide reliable disease awareness, preliminary symptom triage and directions to the nearest primary health centre for rural communities.",
+      "Voice and text Malayalam assistant for disease awareness, preliminary triage, and locating nearby primary health centres.",
   },
   {
     title: "Real-time human-wildlife conflict early warning",
     category: "Forestry & Public Safety (YIP Kerala)",
     theme: "Disaster & climate",
     description:
-      "Forest-fringe villages in Wayanad, Palakkad and Idukki face frequent elephant and wild boar intrusions. Deploy camera-trap edge AI or seismic and acoustic sensors to alert villagers and forest officials in real time.",
+      "Edge-AI camera traps and seismic/acoustic sensors alerting forest-fringe villages and officials to elephant or boar intrusions.",
   },
   {
     title: "Campus net-zero energy and smart water leak audit",
     category: "Smart Campus (Kerala Hackathon)",
     theme: "Campus & access",
     description:
-      "Universities and engineering colleges waste significant electricity and water through unmonitored air-conditioners and leaking hostel pipelines. Build an IoT sub-metering dashboard with ML anomaly detection to flag leaks and waste.",
+      "IoT sub-metering dashboard with ML anomaly detection to flag hostel pipeline leaks and unmonitored AC power waste.",
   },
   {
     title: "Automated hostel mess food-waste and surplus redistribution",
     category: "Smart Campus & FoodTech (SIH)",
     theme: "Waste & energy",
     description:
-      "Forecast daily hostel mess demand using student attendance and menu patterns to cut food waste, and integrate an automated alert system to redistribute surplus cooked food to nearby shelters.",
+      "Demand forecasting from mess attendance to cut food waste, paired with alerts to redistribute surplus meals to shelters.",
   },
   {
     title: "Campus emergency SOS and location tracker",
     category: "Campus Safety (Kerala Hackathon)",
     theme: "Campus & access",
     description:
-      "Enable instant incident reporting on sprawling campuses with a shake-to-activate, geofenced SOS app that transmits live audio and location via GPS, BLE or Wi-Fi directly to campus security.",
+      "Shake-to-activate, geofenced SOS app sending live audio and GPS/BLE/Wi-Fi location directly to campus security.",
   },
   {
     title: "Smart microgrid and peer-to-peer solar trading for panchayats",
     category: "Renewable Energy (YIP Kerala / SIH)",
     theme: "Waste & energy",
     description:
-      "Enable prosumers with rooftop solar panels in Kerala's panchayats to monitor generation and trade surplus energy with neighbours through a transparent microgrid billing platform.",
+      "Microgrid billing platform letting rooftop solar households monitor generation and trade surplus power with neighbours.",
   },
   {
     title: "Digital marketplace and quality grading for Kudumbashree artisans",
     category: "Traditional Industries & MSME (YIP Kerala)",
     theme: "Livelihoods & MSME",
     description:
-      "Empower Kudumbashree units and traditional coir and handloom artisans with AI-assisted product cataloguing, quality grading and a direct-to-consumer e-commerce platform.",
+      "AI-assisted product cataloguing, quality grading, and direct e-commerce storefront for Kudumbashree coir and handloom units.",
   },
   {
     title: "Gamified disaster-preparedness training for schools",
     category: "Education & Disaster Management (SIH)",
     theme: "Disaster & climate",
     description:
-      "Develop an interactive, gamified simulation platform aligned with school curricula to train students on practical responses to floods, landslides, fires and first aid.",
+      "Interactive school simulation platform teaching practical flood, landslide, fire, and first-aid response.",
   },
   {
     title: "Smart water quality and salinity monitoring for the backwaters",
     category: "Water Management (YIP Kerala)",
     theme: "Health & water",
     description:
-      "Monitor pH, turbidity, dissolved oxygen and salinity across Vembanad and Ashtamudi lakes using low-cost floating IoT buoys to protect aquatic ecosystems and houseboat tourism.",
+      "Low-cost floating IoT buoys tracking pH, turbidity, dissolved oxygen, and salinity across Vembanad and Ashtamudi lakes.",
   },
   {
     title: "AI-assisted sign-language and speech-to-text classroom companion",
     category: "Education & Accessibility (SIH / YIP)",
     theme: "Campus & access",
     description:
-      "Bridge communication gaps for hearing-impaired students by building a real-time speech-to-text and sign-language avatar or captioning tool supporting English and Malayalam.",
+      "Real-time speech-to-text and sign-language captioning tool supporting English and Malayalam for hearing-impaired students.",
   },
   {
     title: "E-waste collection and authorised-recycler traceability portal",
     category: "Clean & Green Tech (SIH)",
     theme: "Waste & energy",
     description:
-      "Map authorised e-waste collection centres across districts, schedule doorstep pickups and provide traceable disposal certificates to citizens and institutions.",
+      "District-wide map of authorised e-waste centres with doorstep pickup scheduling and traceable disposal certificates.",
   },
 ];
 

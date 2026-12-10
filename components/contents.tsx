@@ -18,6 +18,12 @@ export function Contents() {
       <div className="shell contents__inner">
         <p className="contents__label">Contents</p>
         <ol className="contents__list">
+          <li className="contents__home">
+            <a href="#top">
+              <span>00</span>
+              Home
+            </a>
+          </li>
           {items.map(([number, label, href]) => (
             <li key={href}>
               <a href={href}>

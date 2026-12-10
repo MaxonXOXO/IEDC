@@ -18,9 +18,8 @@ export function Team() {
       }
       intro={
         <p>
-          Two faculty coordinators and ten student leads make up the 2025–26
-          executive committee. They run the reviews, the workshops, the workshop
-          floor and the portal.
+          Two faculty coordinators and ten student leads running reviews,
+          workshops, and the portal.
         </p>
       }
       className="team"

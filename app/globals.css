@@ -1131,6 +1131,10 @@ textarea {
   margin-left: auto;
 }
 
+.contents__home {
+  display: none;
+}
+
 .contents__list a {
   display: inline-flex;
   align-items: baseline;
@@ -2513,6 +2517,8 @@ textarea {
 .frame--1,
 .frame--4 {
   grid-column: span 2;
+  grid-row: span 2;
+  aspect-ratio: auto;
 }
 
 .frame img {
@@ -4000,6 +4006,8 @@ textarea {
   .frame--1,
   .frame--4 {
     grid-column: span 1;
+    grid-row: span 1;
+    aspect-ratio: 4 / 3;
   }
 
   .contact__form-head {
@@ -4072,7 +4080,15 @@ textarea {
     gap: 0.55rem 1rem;
   }
 
-  .contents__list a {
+  .contents__home {
+    display: block;
+  }
+
+  .contents__home {
+  display: none;
+}
+
+.contents__list a {
     align-items: flex-start;
     white-space: normal;
     line-height: 1.35;

@@ -16,10 +16,7 @@ export function Record() {
         </>
       }
       intro={
-        <p>
-          A calendar of proceedings and a contact sheet from the room. The
-          photographs are from real IEDC sessions on campus.
-        </p>
+        <p>Proceeding calendar and real campus session photographs.</p>
       }
       className="record"
     >
